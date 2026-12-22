@@ -1,0 +1,46 @@
+{
+  "title": "Ice Age 4 Continental Drift",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Ice Age 4 Continental Drift.mp4",
+  "segmentTime": 9,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 1149,
+      "default": true
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 2069,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt1667889",
+  "createdAt": "2026-12-22T18:19:13Z",
+  "imdbId": "tt1667889",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
